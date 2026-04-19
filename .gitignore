@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.olean
+runs/
+artifacts/
+.lake/
+lake-packages/

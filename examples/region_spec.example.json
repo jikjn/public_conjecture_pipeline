@@ -1,0 +1,35 @@
+{
+  "region_name": "Random CSP threshold geometry",
+  "description": "Study a finite-domain random CSP family in which empirical evidence suggests a structured gap between satisfiability, algorithmic, and proof-complexity thresholds. The target is not to restate a famous threshold conjecture, but to search for a proxy object that organizes several threshold phenomena through one local-to-global mechanism.",
+  "local_evidence_modules": [
+    {
+      "name": "Stable empirical regularity",
+      "description": "Across repeated simulations, the algorithmic threshold, proof-complexity threshold, and satisfiability threshold move together but do not coincide."
+    },
+    {
+      "name": "Weak-result chain",
+      "description": "Boundary expansion lemmas and local witness statistics are available in several regimes, but no single object unifies them."
+    },
+    {
+      "name": "Explicit obstruction",
+      "description": "Local obstructions can be stated in terms of neighborhoods, extension failures, and witness-transfer defects."
+    },
+    {
+      "name": "Proxy-object pressure",
+      "description": "A local operator built from extension tables or witness transfer appears more stable than direct threshold formulas."
+    }
+  ],
+  "partial_results": [
+    "Sharp threshold behavior is visible numerically in restricted template families.",
+    "Local-to-global propagation appears in some bounded-width proof systems.",
+    "Several proposed explanations are still too close to existing threshold templates."
+  ],
+  "candidate_pool": [],
+  "constraints": [
+    "Do not restate famous conjectures or rename existing templates.",
+    "Prefer a region-driven mechanism over a proposition-driven wish list.",
+    "Require a concrete proxy object and a usable evidence chain.",
+    "Reject purely metaphorical cross-domain bridges."
+  ],
+  "candidate_count": 5
+}

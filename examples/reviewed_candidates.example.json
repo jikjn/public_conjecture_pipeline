@@ -1,0 +1,103 @@
+{
+  "candidates": [
+    {
+      "id": "C001",
+      "title": "Boundary Extendability Spectral Unification",
+      "natural_language_statement": "For a finite-domain random CSP family with a stable critical window, if boundary extendability data, algorithmic thresholds, proof-complexity thresholds, and satisfiability thresholds can be observed on a shared proxy object, then the phase diagram is organized by spectral bifurcations of one renormalization operator.",
+      "domain": "Random CSP and average-case proof complexity",
+      "proxy_object": "Boundary extendability relation and renormalization operator",
+      "relation_type": "phase transition spectral unification",
+      "evidence_chain": [
+        "Empirical threshold separation persists across related templates.",
+        "Local extension failures can be measured on comparable neighborhoods.",
+        "Weak propagation results suggest a common operator-level description."
+      ],
+      "object_class": "finite-domain random CSP family with stable critical window",
+      "invariants": [
+        "algorithmic threshold",
+        "proof-complexity threshold",
+        "satisfiability threshold",
+        "spectral bifurcation profile"
+      ],
+      "statement_template": "A shared local proxy object determines multiple threshold projections through one operator-level mechanism.",
+      "why_not_template_migration": "The candidate centers a new proxy object rather than renaming a standard threshold-separation claim.",
+      "risk_flags": [
+        "Operator still needs a more explicit canonical construction."
+      ],
+      "confidence": 0.79,
+      "semantic_review": {
+        "foundationality": 8.5,
+        "novelty": 8.5,
+        "potential_significance": 8.0,
+        "retain": true,
+        "rationale": "The candidate compresses algorithmic, proof-complexity, and satisfiability phenomena into a shared local object with an explicit threshold mechanism.",
+        "strengths": [
+          "Concrete proxy object",
+          "Strong local-to-global evidence chain",
+          "Clear mathematical region"
+        ],
+        "weaknesses": [
+          "Operator definition is still schematic."
+        ],
+        "risk_flags": [
+          "Could collapse into an existing threshold formalism if the operator is not made canonical."
+        ],
+        "recommended_next_step": "Clarify the operator construction and specify one theorem form that can enter Lean.",
+        "lean_formalization_notes": [
+          "Use a phase-transition relation predicate.",
+          "Model the operator and threshold observables as placeholder invariants."
+        ]
+      },
+      "retain_for_formalization": true
+    },
+    {
+      "id": "C002",
+      "title": "Local Witness Transfer Resonance",
+      "natural_language_statement": "For bounded-width proof systems on structured SAT families, if local witness transfer operators and resonance defects can be tracked on neighborhood growth, then proof hardness transitions are controlled by one propagation mechanism rather than by isolated global threshold markers.",
+      "domain": "Proof complexity and SAT",
+      "proxy_object": "Local witness transfer operator",
+      "relation_type": "structure propagation resonance",
+      "evidence_chain": [
+        "Local witness transfer statistics persist across nearby instances.",
+        "Hardness transitions coincide with propagation defects in selected regimes.",
+        "Existing explanations do not yet unify local witness data and proof hardness."
+      ],
+      "object_class": "structured SAT family with bounded-width proof measures",
+      "invariants": [
+        "witness transfer defect",
+        "neighborhood growth profile",
+        "proof hardness transition"
+      ],
+      "statement_template": "A local propagation object organizes the observed hardness transition.",
+      "why_not_template_migration": "The candidate is expressed through a local witness-transfer proxy rather than a renamed SAT threshold folklore claim.",
+      "risk_flags": [
+        "Need sharper relation between resonance defect and proof measure."
+      ],
+      "confidence": 0.73,
+      "semantic_review": {
+        "foundationality": 8.0,
+        "novelty": 8.0,
+        "potential_significance": 7.5,
+        "retain": true,
+        "rationale": "The candidate isolates a mechanism-level proxy object in proof complexity instead of relying on broad analogy.",
+        "strengths": [
+          "Clear object class",
+          "Checkable proxy object",
+          "Useful evidence chain"
+        ],
+        "weaknesses": [
+          "Formal relation still needs one canonical theorem shape."
+        ],
+        "risk_flags": [
+          "Could remain too vague if witness-transfer observables are not fixed."
+        ],
+        "recommended_next_step": "Freeze one formal relation and map the witness-transfer observables into a Lean placeholder theorem.",
+        "lean_formalization_notes": [
+          "Use a structure-propagation relation predicate.",
+          "Model resonance defect as an invariant."
+        ]
+      },
+      "retain_for_formalization": true
+    }
+  ]
+}
